@@ -1,0 +1,5 @@
+{
+  "name": "TikTok 2 YouTube Automator",
+  "description": "App to automate downloading TikTok videos and uploading to YouTube based on your workflow logic.",
+  "requestFramePermissions": []
+}
